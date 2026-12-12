@@ -1,0 +1,27 @@
+name: Bug in a script or skill
+description: Wrong transliteration, broken script, misleading skill text
+labels: ["bug"]
+body:
+  - type: input
+    id: input
+    attributes:
+      label: Input
+      placeholder: "militsiya"
+    validations:
+      required: true
+  - type: input
+    id: got
+    attributes:
+      label: What Tilmoch produced
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: What it should be
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (rule, source, agent used)

@@ -1,0 +1,35 @@
+key,en,ru,uz_latn,uz_cyrl,kaa,kk,ky,tg,status,notes
+play,Play,Играть,Oʻynash,Ўйнаш,Oynaw,Ойнау,Ойноо,Бозӣ кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+settings,Settings,Настройки,Sozlamalar,Созламалар,Sazlawlar,Баптаулар,Жөндөөлөр,Танзимот,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+continue_action,Continue,Продолжить,Davom etish,Давом этиш,Dawam etiw,Жалғастыру,Улантуу,Идома додан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+back,Back,Назад,Orqaga,Орқага,Artqa,Артқа,Артка,Бозгашт,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+level,Level,Уровень,Daraja,Даража,Dáreje,Деңгей,Деңгээл,Сатҳ,needs-native-review,AI draft
+new_game,New game,Новая игра,Yangi oʻyin,Янги ўйин,Jańa oyın,Жаңа ойын,Жаңы оюн,Бозии нав,needs-native-review,AI draft
+restart,Restart,Начать заново,Qaytadan boshlash,Қайтадан бошлаш,Qaytadan baslaw,Қайта бастау,Кайра баштоо,Аз нав оғоз кардан,needs-native-review,AI draft
+pause,Pause,Пауза,Pauza,Пауза,Pauza,Кідірту,Пауза,Таваққуф,needs-native-review,AI draft
+exit,Exit,Выход,Chiqish,Чиқиш,Shıǵıw,Шығу,Чыгуу,Баромад,needs-native-review,AI draft
+language,Language,Язык,Til,Тил,Til,Тіл,Тил,Забон,needs-native-review,AI draft
+sound,Sound,Звук,Ovoz,Овоз,Dawıs,Дыбыс,Үн,Садо,needs-native-review,AI draft
+music,Music,Музыка,Musiqa,Мусиқа,Muzıka,Музыка,Музыка,Мусиқӣ,needs-native-review,AI draft
+shop,Shop,Магазин,Doʻkon,Дўкон,Dúkan,Дүкен,Дүкөн,Мағоза,needs-native-review,AI draft
+coins,Coins,Монеты,Tangalar,Тангалар,Teńgeler,Тиындар,Тыйындар,Тангаҳо,needs-native-review,AI draft
+loading,Loading…,Загрузка…,Yuklanmoqda…,Юкланмоқда…,Júklenbekte…,Жүктелуде…,Жүктөлүүдө…,Боргирӣ…,needs-native-review,AI draft
+yes,Yes,Да,Ha,Ҳа,Awa,Иә,Ооба,Ҳа,needs-native-review,AI draft
+no,No,Нет,Yoʻq,Йўқ,Yaq,Жоқ,Жок,Не,needs-native-review,AI draft
+cancel,Cancel,Отмена,Bekor qilish,Бекор қилиш,Biykar etiw,Бас тарту,Жокко чыгаруу,Бекор кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+save,Save,Сохранить,Saqlash,Сақлаш,Saqlaw,Сақтау,Сактоо,Захира кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+you_win,You win!,Вы победили!,Siz yutdingiz!,Сиз ютдингиз!,Siz jeńdińiz!,Сіз жеңдіңіз!,Сиз жеңдиңиз!,Шумо ғолиб шудед!,needs-native-review,AI draft
+try_again,Try again,Повторить,Qayta urinish,Қайта уриниш,Qayta urınıw,Қайталау,Кайталоо,Такрор кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+create,Create,Создать,Yaratish,Яратиш,Jaratıw,Құру,Түзүү,Сохтан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+add,Add,Добавить,Qoʻshish,Қўшиш,Qosıw,Қосу,Кошуу,Илова кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+delete,Delete,Удалить,Oʻchirish,Ўчириш,Óshiriw,Жою,Өчүрүү,Нест кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+send,Send,Отправить,Yuborish,Юбориш,Jiberiw,Жіберу,Жөнөтүү,Фиристодан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+pay,Pay,Оплатить,Toʻlash,Тўлаш,Tólew,Төлеу,Төлөө,Пардохт кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+sign_in,Sign in,Войти,Kirish,Кириш,Kiriw,Кіру,Кирүү,Ворид шудан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+sign_up,Sign up,Зарегистрироваться,Roʻyxatdan oʻtish,Рўйхатдан ўтиш,Dizimnen ótiw,Тіркелу,Катталуу,Сабти ном,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+search,Search,Поиск,Qidirish,Қидириш,Izlew,Іздеу,Издөө,Ҷустуҷӯ,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+download,Download,Скачать,Yuklab olish,Юклаб олиш,Júklep alıw,Жүктеп алу,Жүктөп алуу,Боргирӣ кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+share,Share,Поделиться,Ulashish,Улашиш,Bólisiw,Бөлісу,Бөлүшүү,Мубодила кардан,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+save_changes,Save changes,Сохранить изменения,Oʻzgarishlarni saqlash,Ўзгаришларни сақлаш,Ózgerislerdi saqlaw,Өзгерістерді сақтау,Өзгөртүүлөрдү сактоо,Захираи тағйирот,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+continue_game,Continue game,Продолжить игру,Oʻyinni davom ettirish,Ўйинни давом эттириш,Oyındı dawam ettiriw,Ойынды жалғастыру,Оюнду улантуу,Идомаи бозӣ,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft
+claim_reward,Claim reward,Забрать награду,Mukofotni olish,Мукофотни олиш,Sıylıqtı alıw,Сыйлықты алу,Сыйлыкты алуу,Гирифтани мукофот,needs-native-review,ru and uz_latn: owner vocabulary; other columns AI draft

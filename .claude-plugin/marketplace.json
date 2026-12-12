@@ -1,0 +1,20 @@
+{
+  "name": "tilmoch",
+  "description": "Marketplace for Tilmoch - Central Asian localization skills",
+  "owner": {
+    "name": "Feruzbek Otaqulov (Dasta Creative)",
+    "url": "https://github.com/Feruzbek1619"
+  },
+  "plugins": [
+    {
+      "name": "tilmoch",
+      "description": "Uzbek Latin/Cyrillic transliteration, UI localization rules and a shared UI glossary for uz, kaa, kk, ky and tg.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Feruzbek Otaqulov (Dasta Creative)",
+        "url": "https://github.com/Feruzbek1619"
+      }
+    }
+  ]
+}

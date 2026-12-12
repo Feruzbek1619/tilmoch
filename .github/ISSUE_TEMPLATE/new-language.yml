@@ -1,0 +1,23 @@
+name: New language
+description: Propose adding a language (Turkmen, Uyghur, …)
+labels: ["new language"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language and locale code
+      placeholder: "Turkmen - tk-TM"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Script, special letters, plural / formality notes
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can translate the existing glossary terms into this language

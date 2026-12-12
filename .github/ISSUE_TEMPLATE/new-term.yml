@@ -1,0 +1,37 @@
+name: New glossary term / correction
+description: Add a UI term or fix a translation (no coding needed)
+labels: ["glossary", "good first issue"]
+body:
+  - type: input
+    id: en
+    attributes:
+      label: English term
+      placeholder: "Leaderboard"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      multiple: true
+      options: [Uzbek (Latin), Uzbek (Cyrillic), Karakalpak, Kazakh, Kyrgyz, Tajik]
+    validations:
+      required: true
+  - type: textarea
+    id: translation
+    attributes:
+      label: Your translation(s)
+      description: One per line, e.g. "kk: Көшбасшылар тізімі"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context (optional)
+      description: Where is it shown? Button, title, message…
+  - type: checkboxes
+    id: native
+    attributes:
+      label: Native speaker
+      options:
+        - label: I am a native or fluent speaker of this language

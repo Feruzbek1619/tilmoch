@@ -1,0 +1,24 @@
+{
+  "name": "tilmoch",
+  "version": "0.1.0",
+  "description": "Central Asian localization skills for AI agents: Uzbek Latin/Cyrillic transliteration, UI localization rules and a shared UI glossary for uz, kaa, kk, ky and tg.",
+  "author": {
+    "name": "Feruzbek Otaqulov (Dasta Creative)",
+    "url": "https://github.com/Feruzbek1619"
+  },
+  "homepage": "https://github.com/Feruzbek1619/tilmoch",
+  "repository": "https://github.com/Feruzbek1619/tilmoch",
+  "license": "MIT",
+  "keywords": [
+    "localization",
+    "i18n",
+    "uzbek",
+    "karakalpak",
+    "kazakh",
+    "kyrgyz",
+    "tajik",
+    "central-asia",
+    "transliteration",
+    "agent-skills"
+  ]
+}
