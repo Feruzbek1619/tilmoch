@@ -12,7 +12,7 @@ Instructions for AI coding agents (Claude Code, Codex, Cursor, Gemini…) workin
 
 ## Working on this repository
 
-- Keep scripts dependency-free (Python standard library only, Python ≥ 3.9).
+- Keep scripts dependency-free (Python standard library only, Python 3.11+).
 - After any change run:
   ```bash
   python3 -m unittest discover -s tests

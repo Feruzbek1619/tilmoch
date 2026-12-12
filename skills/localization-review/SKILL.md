@@ -15,7 +15,7 @@ python3 scripts/lint_strings.py --reference ru lib/l10n/          # ru is the so
 python3 scripts/lint_strings.py --apostrophe ascii assets/i18n/   # project keeps plain ' in Uzbek
 ```
 
-The path is relative to this skill's folder. Python 3.9+, no dependencies. Exit code 1 means errors.
+The path is relative to this skill's folder. Python 3.11+, no dependencies. Exit code 1 means errors.
 
 | Code | What it catches | Why it matters |
 |---|---|---|

@@ -17,7 +17,7 @@ python3 scripts/translit.py --normalize "o'yin ma'no"                # oʻyin ma
 python3 scripts/translit.py --to cyrl < strings_uz.txt                # whole file via stdin
 ```
 
-The path is relative to this skill's folder. Python 3.9+, no dependencies.
+The path is relative to this skill's folder. Python 3.11+, no dependencies.
 
 ## Apostrophes: the project decides
 

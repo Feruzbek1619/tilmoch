@@ -50,7 +50,7 @@ AI agents translate into Central Asian languages as if they were "Russian with o
 | [`localization-review`](skills/localization-review/SKILL.md) | A second pair of eyes before anyone says "done": a linter for .arb, JSON, strings.xml, .strings and .po (missing keys, lost placeholders, Latin letters hidden in Cyrillic words, mixed apostrophes, emoji, dashes) plus the checks a machine cannot do |
 | [`glossary/ui-terms.csv`](glossary/ui-terms.csv) | Shared UI glossary for apps and games: en, ru, uz-Latn, uz-Cyrl, kaa, kk, ky, tg |
 
-Try the scripts directly (Python 3.9+, no dependencies):
+Try the scripts directly (Python 3.11+, no dependencies):
 
 ```bash
 # Uzbek Latin <-> Cyrillic
