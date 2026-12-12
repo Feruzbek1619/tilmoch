@@ -2,7 +2,7 @@
 
 All notable changes are listed here. The project uses [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] - unreleased
+## [0.1.0] - 2026-12-12
 
 ### Added
 - `central-asian-localization/references/studio-rules.md`: 18 localization corrections from shipping real games, apps and sites, linked from both skills.
