@@ -71,6 +71,8 @@ app_uz.arb:levelDone: ERROR placeholder placeholders [] differ from 'ru' ['{n}']
 app_uz.arb:shop: ERROR emoji emoji in UI copy
 ```
 
+Both skills also link [`studio-rules.md`](skills/central-asian-localization/references/studio-rules.md): 18 corrections a studio owner had to repeat while shipping real products (minimum language set, removing a language everywhere, store fields per language, search after a language change), each with how often it came up.
+
 ## Languages
 
 | Language | Code | Script | Glossary |

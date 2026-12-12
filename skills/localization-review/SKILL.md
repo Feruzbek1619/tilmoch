@@ -7,6 +7,8 @@ description: Review translation files and localized screens before anyone says "
 
 An agent that translated strings will report "done" too early. This skill is the second pair of eyes: a machine pass first, then the checks a machine cannot do. Nothing is reported as done until both pass.
 
+**Studio rules.** Also follow "Review" in [`studio-rules.md`](../central-asian-localization/references/studio-rules.md): corrections from shipping real products, with how often each came up.
+
 ## 1. Machine pass (always)
 
 ```bash

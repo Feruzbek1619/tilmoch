@@ -7,6 +7,8 @@ description: Localize apps, games, websites and dashboards into Russian, Uzbek (
 
 Rules collected from real shipped products (mobile games, marketplaces, dashboards, sites) for Central Asia. Every rule below came from a bug a user or the owner actually saw. Most bugs come from treating these languages as "Russian with other words".
 
+**Studio rules.** Also follow "Scope and languages", "Words and tone" and "Stores, links and search" in [`studio-rules.md`](references/studio-rules.md): corrections from shipping real products, with how often each came up.
+
 ## 0. Hard rules (never break)
 
 1. **No user-facing string in a component.** Every string goes through i18n or a content file. This is the most common complaint and the first thing to check.
