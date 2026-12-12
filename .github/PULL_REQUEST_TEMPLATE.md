@@ -13,5 +13,5 @@
 
 - [ ] `python3 -m unittest discover -s tests` passes
 - [ ] `python3 scripts/validate_glossary.py` passes
-- [ ] For glossary reviews: I am a native/fluent speaker and set `status` to `reviewed` only for rows I checked
+- [ ] For glossary reviews: I am a native/fluent speaker and added `<lang>: @me` to `notes` only for words I checked
 - [ ] `CHANGELOG.md` updated (if user-visible)

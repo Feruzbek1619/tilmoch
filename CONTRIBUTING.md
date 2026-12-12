@@ -18,7 +18,8 @@ Thank you! Tilmoch only works if native speakers check it. **You do not need to 
   ```bash
   python3 skills/uzbek-transliteration/scripts/translit.py --to cyrl "Yangi oʻyin"
   ```
-- When you have verified a row as a native speaker, change its `status` to `reviewed` and add your GitHub username to `notes` (e.g. `kk: @username`).
+- When you have checked a word in your language column as a native speaker, add `<lang>: @your-username` to that row's `notes` (e.g. `AI draft; kk: @username`). Leave `status` as it is: the maintainer sets `reviewed` once every language in the row has a reviewer.
+- No git needed: open the file on GitHub, press the pencil icon, edit, then **Propose changes**. GitHub creates the pull request for you.
 - Button labels: verb + object, sentence case, formal (`siz` / `Сіз` / `Сиз` / `Шумо`), no trailing period, no emoji, no em dashes.
 - Never write OK, Submit or Proceed. Errors say what happened and what to do.
 
